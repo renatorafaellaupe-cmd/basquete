@@ -1,5 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/sala/:codigo", "destination": "/index.html" }
-  ]
-}
